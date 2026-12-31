@@ -1,7 +1,7 @@
 {
   "name": "ba-workspace-public",
-  "version": "1.0.2",
-  "description": "BA agent and skills for project documents: kickoff and requirement decks, MOM, BRD, feature spec, Jira tickets, test scripts and UAT runs, and user manuals, with a blank, unbranded template for each.",
+  "version": "1.0.3",
+  "description": "For BAs with a lot of project documents to write: kickoff and requirement decks, MOM, BRD, specs, Jira tickets, test scripts, UAT runs and user manuals. Blank templates included.",
   "author": {
     "name": "Kate"
   },
