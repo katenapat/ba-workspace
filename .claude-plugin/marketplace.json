@@ -1,0 +1,14 @@
+{
+  "name": "katenapat",
+  "description": "BA agent and skills for project documents",
+  "owner": {
+    "name": "Kate"
+  },
+  "plugins": [
+    {
+      "name": "ba-workspace-public",
+      "source": "./",
+      "description": "BA agent and skills for project documents: kickoff and requirement decks, MOM, BRD, feature spec, Jira tickets, test scripts and UAT runs, and user manuals, with a blank, unbranded template for each."
+    }
+  ]
+}
